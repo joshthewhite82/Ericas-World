@@ -1,0 +1,9 @@
+{
+  "name": "ericas-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "screenshots": "node capture-screenshots.mjs"
+  }
+}

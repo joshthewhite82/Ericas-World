@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Erica's World — 45 countries explored. Travel blog, guides, and stories from Erica.">
+  <title>Erica's World | Travel Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="nav__brand" href="#home"><span class="nav__brand-name">Erica's World</span><span class="nav__brand-tag">Travel blog</span></a>
+      <ul class="nav__links">
+        <li><a class="nav__link" href="#home">Home</a></li><li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#countries">Countries</a></li><li><a class="nav__link" href="#guides">Guides</a></li>
+        <li><a class="nav__link" href="#journal">Journal</a></li><li><a class="nav__link" href="#gallery">Gallery</a></li>
+        <li><a class="nav__link" href="#connect">Connect</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="hero hero--home" aria-label="Welcome">
+      <div class="hero__content container">
+        <p class="hero__eyebrow">45 Countries · Endless Stories</p>
+        <h1 class="hero__title">Welcome to <em>Erica's World</em></h1>
+        <p class="hero__tagline">Tap any country below to see photos and stories from my adventures around the globe.</p>
+        <a class="hero__cta" href="#countries">Explore the map</a>
+      </div>
+    </section>
+    <section id="about" class="section">
+      <div class="container about__grid">
+        <div class="about__photo"><img src="images/erica.jpg" alt="Erica, travel blogger" width="800" height="1000"></div>
+        <div class="about__text">
+          <p class="section__eyebrow">About the blogger</p>
+          <h2>Hi, I'm Erica</h2>
+          <p class="about__lead">Travel blogger, photographer, and creator with a passport full of stamps.</p>
+          <p>Eight years across <strong>45 countries</strong>—Hong Kong neon, New Zealand fjords, Roman cobblestones, Moroccan medinas.</p>
+          <p>Click any country for galleries and field notes. Scroll for guides, journal entries, and favorites.</p>
+          <div class="about__stats">
+            <div><span class="stat__num">45</span><span class="stat__label">Countries</span></div>
+            <div><span class="stat__num">1.2M</span><span class="stat__label">Followers</span></div>
+            <div><span class="stat__num">200+</span><span class="stat__label">Guides</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="countries" class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Interactive map</p>
+          <h2>Countries I've Explored</h2>
+          <p class="countries-intro">Click any country for <strong>3 photos</strong> and personal notes. One open at a time.</p>
+        </header>
+        <div id="countries-root"></div>
+      </div>
+    </section>
+    <section id="guides" class="section">
+      <div class="container">
+        <header class="section__header"><p class="section__eyebrow">Deep dives</p><h2>Featured City Guides</h2><p>Long-form guides for destinations I know inside out.</p></header>
+        <div id="guides-root" class="guides-grid"></div>
+      </div>
+    </section>
+    <section id="journal" class="section section--alt">
+      <div class="container">
+        <header class="section__header"><p class="section__eyebrow">From the road</p><h2>Travel Journal</h2><p>Thoughts and moments between the country guides.</p></header>
+        <div id="journal-root" class="journal-grid"></div>
+      </div>
+    </section>
+    <section id="gallery" class="section">
+      <div class="container">
+        <header class="section__header"><p class="section__eyebrow">Through my lens</p><h2>Photo Gallery</h2><p>Favorite frames from across the map.</p></header>
+        <div id="gallery-root" class="gallery-grid"></div>
+      </div>
+    </section>
+    <section id="connect" class="section section--alt">
+      <div class="container">
+        <div class="connect__box">
+          <div>
+            <h2>Let's Connect</h2>
+            <p>New guides monthly—follow for stories, packing lists, and travel fails turned lessons.</p>
+            <p><strong>Collabs &amp; press:</strong> hello@ericasworld.com</p>
+          </div>
+          <div id="connect-social" class="connect__social"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer__inner container">
+      <div><p class="footer__logo">Erica's World</p><p class="footer__tagline">45 countries. One curious traveler.</p></div>
+      <div><p class="footer__social-label">Follow</p><ul class="social-links" id="footer-social"></ul></div>
+    </div>
+    <div class="footer__bottom"><p>&copy; 2026 Erica's World. All rights reserved.</p></div>
+  </footer>
+  <script src="site.js"></script>
+</body>
+</html>
